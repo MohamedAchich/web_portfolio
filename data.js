@@ -12,7 +12,7 @@ const PROFILE = {
   cvFrench: './CV_Mohamed_Achich_FR.pdf'
 };
 
-const SKILLS = ['Angular', 'React', 'Java', 'Golang', 'Node.js', 'TR-069 / TR-369', 'Docker', 'PostgreSQL'];
+const SKILLS = ['React / Next.js', 'Angular', 'TypeScript', 'Node.js', 'NestJS', 'Golang', 'PostgreSQL', 'Docker'];
 
 /* Logo files live in ./assets/logo — dropped in by the user, matched 1:1 below. */
 const LANGUAGES_FRAMEWORKS = [
@@ -20,7 +20,6 @@ const LANGUAGES_FRAMEWORKS = [
   { name: 'Java', logo: './assets/logo/java' },
   { name: 'JavaScript', logo: './assets/logo/javascript-logo-javascript-icon-transparent-free-png.webp' },
   { name: 'TypeScript', logo: './assets/logo/type_script.png' },
-  { name: 'C', logo: './assets/logo/C_Programming_Language.svg.webp' },
   { name: 'Python', logo: './assets/logo/Python-logo-notext.svg.webp' },
   { name: 'PHP', logo: './assets/logo/php_PNG23.png' },
   { name: 'Node.js', logo: './assets/logo/Node.js_logo.svg.webp' },
@@ -95,49 +94,10 @@ const PROJECTS = [
       'Built the admin panel for managing products, inventory and orders, backed by a REST API in Express.js.',
       'Designed the MongoDB data model and backend architecture for scalable product/order management.'
     ],
-    stack: ['Angular', 'Java', 'MongoDB'], link: 'https://www.youtube.com/watch?v=dA2SKH0pIbs', linkLabel: 'View preview' },
-  { name: 'Luxe Style Clothing Store App', tone: 'night', eyebrow: 'Mobile App · Flutter', image: './assets/Luxe Style Clothing Store App.avif',
-    blurb: 'A modern clothing-store app with an elegant shopping experience, personalized profiles, and smooth cross-platform navigation.',
-    points: [
-      'Designed a modern and elegant UI/UX with smooth navigation and animations.',
-      'Built personalized user profiles and a seamless shopping experience.',
-      'Created responsive screens optimized for performance across platforms.',
-      'Covered the complete customer flow from splash screen to checkout.'
-    ],
-    stack: ['Flutter', 'Dart', 'Figma', 'UI/UX', 'Cross-platform'], link: 'https://www.youtube.com/watch?v=YT8Gjea6bYE', linkLabel: 'Watch demo' },
-  { name: 'Anime Quiz Game', tone: 'night', eyebrow: 'Mobile App · Android', image: './assets/animequiz.jpg',
-    blurb: 'An engaging Android game for anime enthusiasts, combining vibrant UI with intuitive gameplay and scalable architecture.',
-    points: [
-      'Built engaging gameplay for anime enthusiasts with a vibrant, intuitive interface.',
-      'Applied clean coding practices and a scalable application architecture.',
-      'Optimized the game for responsive performance and high user engagement.'
-    ],
-    stack: ['Android', 'Kotlin', 'Java', 'Game Development', 'UI/UX'], link: 'https://www.youtube.com/watch?v=1UjO2AQD3oU', linkLabel: 'Watch demo' },
-  { name: 'Food Delivery Mobile App UI Kit', tone: 'night', eyebrow: 'Mobile Design · Figma', image: './assets/Food Delivery Mobile App UI Kit.avif',
-    blurb: 'A sleek, user-friendly mobile interface kit for a seamless food-ordering experience, from discovery through checkout.',
-    points: [
-      'Designed a complete set of screens for a mobile-first food delivery flow.',
-      'Created an elegant and intuitive interface with vibrant color schemes.',
-      'Built a reusable UI kit for rapid prototyping and product iteration.'
-    ],
-    stack: ['Figma', 'UI/UX Design', 'Mobile Design', 'Prototyping'],
-    images: [
-      './assets/food del 1.png',
-      './assets/food del 2.jpeg',
-      './assets/food del 3.jpeg',
-      './assets/food del 4.jpeg',
-      './assets/food del 5.jpeg'
-    ] }
+    stack: ['Angular', 'Java', 'MongoDB'], link: 'https://www.youtube.com/watch?v=dA2SKH0pIbs', linkLabel: 'View preview' }
 ];
 
-/* Placeholder testimonials — fictional, for layout purposes. Swap in real
-   client quotes before sharing this site publicly; presenting these as
-   genuine endorsements would be misleading. */
-const TESTIMONIALS = [
-  { quote: 'Mohamed shipped our TR-069 controller integration ahead of schedule, and the handover docs meant our team could maintain it without him in the room.', name: 'Karim Belhadj', role: 'CTO, Nordic Broadband Solutions' },
-  { quote: 'He rebuilt our leaderboard system from scratch and it has held up through three tournament launches without a single incident.', name: 'Sara Lindqvist', role: 'Product Lead, Matchday Labs' },
-  { quote: 'Clear communication, realistic estimates, and code our internal team could actually extend after the contract ended.', name: 'Youssef Trabelsi', role: 'Engineering Manager, Atlas ISP Group' }
-];
+const TESTIMONIALS = [];
 
 /* Placeholder blog posts — fictional, written to demonstrate real expertise.
    Each links to a static article page under ./blogs/. */
@@ -161,10 +121,7 @@ const PROJECT_TRANSLATIONS = {
     'EasyCWMP / PIVA Website': { blurb: 'Site de l’entreprise conçu, développé et déployé de bout en bout.', points: ['Frontend React et backend PHP pour les formulaires de contact et notifications e-mail.', 'Gestion de l’hébergement IONOS, du domaine, du DNS, du SSL/TLS et de la maintenance.', 'Optimisation de la structure et des performances pour les prospects techniques.'] },
     'Fan League': { blurb: 'Plateforme d’engagement des fans en temps réel avec système de points et classements Redis.', points: ['Architecture monolithique modulaire avec backend NestJS et frontend React.', 'Double registre de points avec journal append-only auditable.', 'Classements Redis Sorted Set reconstruisibles depuis PostgreSQL.', 'Traitement asynchrone BullMQ prévu pour les scores et contrôles anti-triche.'] },
     'Business ERP': { blurb: 'ERP modulaire pour PME : stock, facturation et ressources humaines.', points: ['Modules indépendants mais intégrés pour le stock, la facturation et les dossiers employés.', 'Contrôle d’accès par rôles avec portails administrateur, manager et équipe.', 'Dashboard Next.js/React et API REST Node.js/Express avec PostgreSQL.', 'Conteneurisation Docker pour des déploiements reproductibles.'] },
-    'E-Commerce Shopping Platform': { blurb: 'Boutique et panneau d’administration MEAN full-stack développés de zéro.', points: ['Application e-commerce MEAN avec boutique client et panneau d’administration.', 'Interface Angular responsive avec catalogue, panier et paiement.', 'Panneau de gestion des produits, stocks et commandes avec API Express.', 'Modèle MongoDB et architecture backend conçus pour évoluer.'] },
-    'Luxe Style Clothing Store App': { blurb: 'Application mobile de boutique de vêtements avec expérience élégante et navigation fluide.', points: ['Interface moderne avec navigation et animations fluides.', 'Profils personnalisés et expérience d’achat simple.', 'Écrans responsifs optimisés pour les performances multiplateformes.', 'Parcours complet du splash screen au paiement.'] },
-    'Anime Quiz Game': { blurb: 'Jeu Android pour les passionnés d’anime avec interface vive et architecture évolutive.', points: ['Gameplay engageant et interface intuitive pour les fans d’anime.', 'Code propre et architecture évolutive.', 'Performances optimisées et forte capacité d’engagement.'] },
-    'Food Delivery Mobile App UI Kit': { blurb: 'Kit d’interface mobile élégant pour une expérience de commande de repas fluide.', points: ['Ensemble complet d’écrans pour un parcours de livraison mobile-first.', 'Interface intuitive avec palette de couleurs dynamique.', 'Kit UI réutilisable pour le prototypage et les itérations produit.'] }
+    'E-Commerce Shopping Platform': { blurb: 'Boutique et panneau d’administration MEAN full-stack développés de zéro.', points: ['Application e-commerce MEAN avec boutique client et panneau d’administration.', 'Interface Angular responsive avec catalogue, panier et paiement.', 'Panneau de gestion des produits, stocks et commandes avec API Express.', 'Modèle MongoDB et architecture backend conçus pour évoluer.'] }
   },
   ar: {
     'ACS/USP Controller Platform': { blurb: 'منصة تحكم متعددة البروتوكولات مبنية كنظام من الخدمات المصغرة.', points: ['بناء معمارية خدمات مصغرة تضم Node.js/Express وNext.js وNestJS باستخدام Docker Compose.', 'تطوير وسطاء Go لبروتوكولات MQTT وSTOMP وWebSocket مع أحداث NATS JetStream.', 'تصميم خدمة RBAC مع بيانات اعتماد منظمة وتخزين KV.', 'إعداد توفير TLS تلقائياً وخطوط بناء إنتاجية محمية.'] },
@@ -172,10 +129,7 @@ const PROJECT_TRANSLATIONS = {
     'EasyCWMP / PIVA Website': { blurb: 'موقع الشركة صُمم وطُوّر ونُشر بالكامل من البداية إلى الإنتاج.', points: ['واجهة React وخلفية PHP لنماذج التواصل وإشعارات البريد.', 'إدارة استضافة IONOS والنطاق وDNS وSSL/TLS والصيانة.', 'تحسين بنية الموقع وسرعته للوصول إلى العملاء التقنيين.'] },
     'Fan League': { blurb: 'منصة تفاعل فوري مع المشجعين ونظام نقاط ولوحات ترتيب باستخدام Redis.', points: ['معمارية أحادية معيارية بواجهة React وخلفية NestJS.', 'نظاما نقاط منفصلان مع سجل إضافي قابل للتدقيق.', 'لوحات ترتيب Redis قابلة لإعادة البناء من PostgreSQL.', 'تخطيط معالجة BullMQ للنقاط وفحوصات مكافحة الغش.'] },
     'Business ERP': { blurb: 'نظام ERP معياري للشركات الصغيرة والمتوسطة يشمل المخزون والفوترة والموارد البشرية.', points: ['وحدات مستقلة ومتكاملة لإدارة المخزون والفوترة وسجلات الموظفين.', 'صلاحيات حسب الأدوار مع بوابات للإدارة والمديرين والموظفين.', 'لوحة Next.js/React وواجهة REST بـ Node.js/Express وقاعدة PostgreSQL.', 'استخدام Docker لنشر متكرر وقابل للضبط.'] },
-    'E-Commerce Shopping Platform': { blurb: 'منصة تجارة إلكترونية ولوحة إدارة MEAN كاملة بُنيت من الصفر.', points: ['متجر إلكتروني ولوحة إدارة مبنيان باستخدام MEAN.', 'واجهة Angular متجاوبة للتصفح والسلة والدفع.', 'إدارة المنتجات والمخزون والطلبات عبر API بـ Express.', 'تصميم نموذج MongoDB ومعمارية خلفية قابلة للتوسع.'] },
-    'Luxe Style Clothing Store App': { blurb: 'تطبيق متجر ملابس بتصميم أنيق وتنقل سلس وتجربة تسوق متكاملة.', points: ['واجهة عصرية مع تنقل وحركات سلسة.', 'ملفات شخصية مخصصة وتجربة شراء سهلة.', 'شاشات متجاوبة محسنة للأداء عبر المنصات.', 'تدفق كامل من شاشة البداية إلى الدفع.'] },
-    'Anime Quiz Game': { blurb: 'لعبة Android لمحبي الأنمي بواجهة حيوية ومعمارية قابلة للتوسع.', points: ['لعب ممتع وواجهة بديهية لمحبي الأنمي.', 'كود نظيف ومعمارية قابلة للتوسع.', 'أداء محسن وتفاعل مرتفع مع المستخدمين.'] },
-    'Food Delivery Mobile App UI Kit': { blurb: 'مجموعة واجهات أنيقة لتجربة طلب طعام سهلة عبر الهاتف.', points: ['مجموعة شاشات كاملة لمسار توصيل mobile-first.', 'واجهة بديهية وألوان حيوية.', 'مجموعة UI قابلة لإعادة الاستخدام للنمذجة وتطوير المنتج.'] }
+    'E-Commerce Shopping Platform': { blurb: 'منصة تجارة إلكترونية ولوحة إدارة MEAN كاملة بُنيت من الصفر.', points: ['متجر إلكتروني ولوحة إدارة مبنيان باستخدام MEAN.', 'واجهة Angular متجاوبة للتصفح والسلة والدفع.', 'إدارة المنتجات والمخزون والطلبات عبر API بـ Express.', 'تصميم نموذج MongoDB ومعمارية خلفية قابلة للتوسع.'] }
   }
 };
 
@@ -198,7 +152,7 @@ const I18N = {
     messageSent: 'Message sent', sentCopy: 'Your email app should have opened a message addressed to Mohamed. Send it to complete your enquiry.', sendAnother: 'Send another',
     preview: 'View preview', demo: 'Watch demo', github: 'View GitHub', close: 'Close', chooseResume: 'Choose résumé language', englishCv: 'English CV', frenchCv: 'French CV', cancel: 'Cancel',
     footerProjects: 'Projects', footerElsewhere: 'Elsewhere', legal: 'Built by hand',
-    testimonials: [{ quote: 'Mohamed shipped our controller integration ahead of schedule, and the handover docs meant our team could maintain it without him in the room.', name: 'Karim Belhadj', role: 'CTO, Nordic Broadband Solutions' }, { quote: 'He rebuilt our leaderboard system from scratch and it has held up through three tournament launches without a single incident.', name: 'Sara Lindqvist', role: 'Product Lead, Matchday Labs' }, { quote: 'Clear communication, realistic estimates, and code our internal team could actually extend after the contract ended.', name: 'Youssef Trabelsi', role: 'Engineering Manager, Atlas ISP Group' }],
+    testimonials: [],
     blogPosts: {
       'golang-for-backend-services': { title: 'Golang for backend services: what changes coming from Node.js', blurb: 'Goroutines instead of callbacks, explicit error handling, and why the standard library gets you further than you think.' },
       'nestjs-api-design': { title: 'Structuring a NestJS API that survives real traffic', blurb: 'Modules, guards and interceptors as boundaries — not boilerplate — plus where Express still wins.' },
@@ -223,7 +177,7 @@ const I18N = {
     firstName: 'Prénom', lastName: 'Nom', email: 'E-mail', message: 'Message', messagePlaceholder: 'Que construisez-vous ?', sendMessage: 'Envoyer le message',
     messageSent: 'Message préparé', sentCopy: "Votre application e-mail devrait avoir ouvert un message adressé à Mohamed. Envoyez-le pour terminer votre demande.", sendAnother: 'Envoyer un autre message',
     preview: 'Voir l’aperçu', demo: 'Voir la démo', github: 'Voir GitHub', close: 'Fermer', chooseResume: 'Choisir la langue du CV', englishCv: 'CV anglais', frenchCv: 'CV français', cancel: 'Annuler', footerProjects: 'Projets', footerElsewhere: 'Liens', legal: 'Créé à la main',
-    testimonials: [{ quote: 'Mohamed a livré notre intégration plus tôt que prévu, avec une documentation qui permet à notre équipe de la maintenir.', name: 'Karim Belhadj', role: 'Directeur technique, Nordic Broadband Solutions' }, { quote: 'Il a reconstruit notre système de classement et il a tenu pendant trois lancements sans incident.', name: 'Sara Lindqvist', role: 'Responsable produit, Matchday Labs' }, { quote: 'Une communication claire, des estimations réalistes et un code que notre équipe peut faire évoluer.', name: 'Youssef Trabelsi', role: 'Responsable ingénierie, Atlas ISP Group' }],
+    testimonials: [],
     blogPosts: {
       'golang-for-backend-services': { title: 'Go pour les services backend : ce qui change après Node.js', blurb: 'Les goroutines plutôt que les callbacks, la gestion explicite des erreurs et la puissance de la bibliothèque standard.' },
       'nestjs-api-design': { title: 'Structurer une API NestJS qui résiste au trafic réel', blurb: 'Les modules, guards et interceptors comme frontières, pas comme du code répétitif.' },
@@ -248,7 +202,7 @@ const I18N = {
     firstName: 'الاسم الأول', lastName: 'اسم العائلة', email: 'البريد الإلكتروني', message: 'الرسالة', messagePlaceholder: 'ماذا تبني؟', sendMessage: 'إرسال الرسالة',
     messageSent: 'تم تجهيز الرسالة', sentCopy: 'من المفترض أن تطبيق البريد الإلكتروني فتح رسالة موجهة إلى محمد. أرسلها لإكمال طلبك.', sendAnother: 'إرسال رسالة أخرى',
     preview: 'عرض المعاينة', demo: 'مشاهدة العرض', github: 'عرض GitHub', close: 'إغلاق', chooseResume: 'اختر لغة السيرة الذاتية', englishCv: 'السيرة الإنجليزية', frenchCv: 'السيرة الفرنسية', cancel: 'إلغاء', footerProjects: 'المشاريع', footerElsewhere: 'روابط أخرى', legal: 'بُني يدوياً',
-    testimonials: [{ quote: 'أنجز محمد تكامل منصتنا قبل الموعد، وكانت وثائق التسليم واضحة لفريقنا.', name: 'كريم بلحاج', role: 'المدير التقني، Nordic Broadband Solutions' }, { quote: 'أعاد بناء نظام الترتيب لدينا وصمد خلال ثلاث بطولات دون أي حادث.', name: 'سارة ليندكفيست', role: 'قائدة المنتج، Matchday Labs' }, { quote: 'تواصل واضح وتقديرات واقعية وكود يمكن لفريقنا تطويره بسهولة.', name: 'يوسف الطرابلسي', role: 'مدير الهندسة، Atlas ISP Group' }],
+    testimonials: [],
     blogPosts: {
       'golang-for-backend-services': { title: 'لغة Go لخدمات الواجهة الخلفية: ما الذي يتغير بعد Node.js؟', blurb: 'المهام المتزامنة بدلاً من الاستدعاءات، ومعالجة الأخطاء بوضوح، وقوة المكتبة القياسية.' },
       'nestjs-api-design': { title: 'بناء واجهة NestJS البرمجية لتتحمل حركة المرور الحقيقية', blurb: 'الوحدات والحراس والمعترضات كحدود واضحة وليست مجرد تعليمات متكررة.' },

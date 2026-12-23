@@ -58,6 +58,7 @@ function ProjectsSection({ t, language }) {
           ))}
         </div>
 
+        {t.testimonials && t.testimonials.length > 0 && (
         <div style={{ display: 'flex', flexDirection: 'column', gap: 'var(--space-xxl)', paddingTop: 'var(--space-xl)', borderTop: '1px solid var(--border-card)' }}>
           <SectionHeading eyebrow={t.testimonialsEyebrow} size="xl" polarity="light">{t.testimonialsTitle}</SectionHeading>
           <div className="ml-testimonials-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 'var(--space-xl)' }}>
@@ -72,6 +73,7 @@ function ProjectsSection({ t, language }) {
             ))}
           </div>
         </div>
+        )}
       </div>
 
       {preview ? (
